@@ -22,8 +22,8 @@ Das Thema wurde positiv aufgenommen und schlussendlich auch gewählt.
 
 ## Woche 3 - 14.10.2021
 ### Ergebnisse vorgestellt
-*Bezier Kurven
-*Erste Implementierung der Mesh Generierung aus der Kurve heraus
+* Bezier Kurven
+* Erste Implementierung der Mesh Generierung aus der Kurve heraus
 
 ### Meine Themen
 Ich habe in der vergangenen Woche ein 1. Konzept ausgearbeitet, hatte aber noch einige Unsicherheiten.
