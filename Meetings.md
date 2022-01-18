@@ -19,6 +19,7 @@ Es wurden mögliche Themen besprochen. Meine Ideen waren unter anderem:
 Beim 2. Meeting wurden noch einmal meine Themenausarbeitungen besprochen. Dabei war auch die Idee einen City Builder mit dem Fokus auf dem Straßennetz umzusetzen.
 Das Thema wurde positiv aufgenommen und schlussendlich auch gewählt.
 
+
 ## Woche 3 - 14.10.2021
 ### Ergebnisse vorgestellt
 *Bezier Kurven
@@ -33,29 +34,44 @@ Ich war mir noch unsicher, ob die Umsetzung eines komplett freien Bausystems nic
 ### Ergebnisse
 Ich soll die Ziele, Risiken und Herangehensweisen dokumentieren. Es ist nicht so wichtig, wenn am Ende nicht alle Funktionen perfekt funktionieren.
 
+
 ## Woche 4 - 21.10.2021
+### Ausgefallen
+
+
+## Woche 5 - 28.10.2021
+### Ausgefallen
+
+
+## Woche 6 - 04.11.2021
 ### 1. Präsentation
 Deshalb keine Besprechung.
 
-## Woche 5 - 28.10.2021
-
-## Woche 6 - 04.11.2021
 
 ## Woche 7 - 11.11.2021
 
+
 ## Woche 8 - 18.11.2021
+### Krank
+
 
 ## Woche 9 - 25.11.2021
 
+
 ## Woche 10 - 02.12.2021
+### Blockwoche
+
 
 ## Woche 11 - 09.12.2021
+
 
 ## Woche 12 - 16.12.2021
 ### 2. Präsentation
 Deshalb keine Besprechung.
 
+
 ## Woche 13 - 13.01.2022
+
 
 ## Woche 14 - 20.01.2022
 ### 3. Präsentation
