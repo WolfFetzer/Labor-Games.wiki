@@ -19,3 +19,15 @@ Beim 2. Meeting wurden noch einmal meine Themenausarbeitungen besprochen. Dabei 
 Das Thema wurde positiv aufgenommen und schlussendlich auch gewählt.
 
 ## Woche 3 - 14.10.2021
+### Ergebnisse vorgestellt
+*Bezier Kurven
+*Erste Implementierung der Mesh Generierung aus der Kurve heraus
+
+### Meine Themen
+Ich habe in der vergangenen Woche ein 1. Konzept ausgearbeitet, hatte aber noch einige Unsicherheiten.
+
+### Freie Platzierung vs. Grid
+Ich war mir noch unsicher, ob die Umsetzung eines komplett freien Bausystems nicht zu kompliziert werden würde. Als Konsequenz daraus müssen die Meshes prozedural generiert werden (Straßen und vor allem Kreuzungen), alle Berechnungen sind Vektorbasiert und es muss viele Checks geben.
+
+### Ergebnisse
+Ich soll die Ziele, Risiken und Herangehensweisen dokumentieren. Es ist nicht so wichtig, wenn am Ende nicht alle Funktionen perfekt funktionieren.
