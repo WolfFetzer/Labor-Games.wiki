@@ -5,13 +5,13 @@ Hier sind alle wöchentlichen Besprechungen während der Labor Games Vorlesung a
 ### Themenbesprechung
 Es wurden mögliche Themen besprochen. Meine Ideen waren unter anderem:
 
-*Ein ARPG im Stile von Diablo, dass zufallsgenerierte Level und ein Lootsystem enthält
-*Ein JRPG im Stile der klassischen Final Fantasys mit einem Fokus auf dem Kampfsystem
-*Eine Göttersimulation auf Basis der ML-Agents
+* Ein ARPG im Stile von Diablo, dass zufallsgenerierte Level und ein Lootsystem enthält
+* Ein JRPG im Stile der klassischen Final Fantasys mit einem Fokus auf dem Kampfsystem
+* Eine Göttersimulation auf Basis der ML-Agents
 
 ### Hinweise
-*Klaren Fokus auf einzelne Systeme setzen
-*Konkrete Beispiele herausarbeiten
+* Klaren Fokus auf einzelne Systeme setzen
+* Konkrete Beispiele herausarbeiten
 
 
 ## Woche 2 - 07.10.2021
