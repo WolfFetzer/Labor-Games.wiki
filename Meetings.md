@@ -13,6 +13,7 @@ Es wurden mögliche Themen besprochen. Meine Ideen waren unter anderem:
 *Klaren Fokus auf einzelne Systeme setzen
 *Konkrete Beispiele herausarbeiten
 
+
 ## Woche 2 - 07.10.2021
 ### Themenwahl
 Beim 2. Meeting wurden noch einmal meine Themenausarbeitungen besprochen. Dabei war auch die Idee einen City Builder mit dem Fokus auf dem Straßennetz umzusetzen.
