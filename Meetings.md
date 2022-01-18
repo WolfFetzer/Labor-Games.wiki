@@ -49,6 +49,16 @@ Deshalb keine Besprechung.
 
 
 ## Woche 7 - 11.11.2021
+### Ergebnisse
+* Implementierung des Bausystems wurde angefangen
+* Die Straßen-Collider werden korrekt erzeugt
+* Die Wegpunkte der Straßen für den Verkehr werden erstellt
+
+### Ziele für die nächste Woche
+* Es soll möglich sein ein richtiges Straßennetz zu bauen, welches korrekt verbunden wird
+
+### Fragen
+* Umsetzung der UI Einblendungen in City Skylines waren mir nicht ganz klar
 
 
 ## Woche 8 - 18.11.2021
@@ -56,6 +66,15 @@ Deshalb keine Besprechung.
 
 
 ## Woche 9 - 25.11.2021
+### Ergebnisse
+* Straßennetze können gebaut werden
+* Kreuzungen werden so miteinander verbunden, dass sie für das Pathfinding benutzt werden können
+
+### Probleme
+Der Aufbau der Datenstruktur welche die Kreuzungen, Straßensegmente, und Wegpunkte sinnvoll miteinander verbindet, dass sowohl die Meshes generiert, der Spielerinput registriert und das Pathfinding funktioniert ist nicht ganz einfach. Hier wird mit Sicherheit später ein Umbau nötig wenn klar ist, welche Funktionen noch gebraucht werden.
+
+### Ziele
+* Es können zwar Straßennetze innerhalb bestehender Straßen angefügt werden, aber wenn man die Enden verbinden möchte, funktioniert das noch nicht
 
 
 ## Woche 10 - 02.12.2021
