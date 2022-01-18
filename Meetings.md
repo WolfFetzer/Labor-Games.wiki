@@ -90,6 +90,17 @@ Deshalb keine Besprechung.
 
 
 ## Woche 13 - 13.01.2022
+###Ergebnisse
+* Mehrere Straßen an einer Kreuzung sind möglich
+* Pathfinding funktioniert auf einer Straße ohne Verbindung
+* Die Wegpunkte vom Haus zur Kreuzung und umgekehrt werden generiert
+* Baugebiete wurden eingefügt
+* 3 unterschiedliche Gebäudearten wurden integriert
+* Menschen mit einfachem Verhalten wurden integriert
+
+### Ziele
+* Kreuzungslogik einbauen
+* Wegpunkte auf der Kreuzung generieren
 
 
 ## Woche 14 - 20.01.2022
