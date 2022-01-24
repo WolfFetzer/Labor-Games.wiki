@@ -1,1 +1,1 @@
-Welcome to the Labor-Games wiki!
+Hier ist die Wiki-Seite für meinen City Builder
